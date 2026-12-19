@@ -1,0 +1,4 @@
+STT,Mã SV,Họ và tên,Giới tính,Ngày sinh,Mã lớp,Điện thoại,Ghi chú
+1,SVTEST26001,Nguyễn Minh Thử,Nam,2004-05-12,CNTT01,0912345678,Kiểm tra nhập CSV
+2,SVTEST26002,Trần Thị Mẫu,Nữ,2005-09-23,CNTT02,0923456789,Kiểm tra giới tính
+3,SVTEST26003,Lê Quốc Thử,Khác,2004-12-01,KT01,,Kiểm tra điện thoại để trống

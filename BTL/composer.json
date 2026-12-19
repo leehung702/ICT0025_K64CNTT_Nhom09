@@ -1,0 +1,10 @@
+{
+  "name": "qld-hp/student-management",
+  "description": "Student management application.",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.1",
+    "shuchkin/simplexls": "^1.0",
+    "shuchkin/simplexlsx": "^1.1"
+  }
+}

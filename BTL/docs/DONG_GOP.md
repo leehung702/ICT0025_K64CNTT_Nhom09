@@ -1,0 +1,67 @@
+# Nhật ký đóng góp thành viên
+
+
+## Ghi nhận theo thành viên
+
+### Lê Tiến Hùng (nhóm trưởng) — UC-01, TC-01–TC-06
+
+- Phạm vi phân công: đăng nhập, phân quyền, bảo mật và cài đặt tài khoản quản trị.
+- Nội dung kỹ thuật cần trình bày khi xác nhận: cách trang đăng nhập phân luồng admin/sinh viên; cách `UserModel` xác minh mật khẩu, ghi nhận lần đăng nhập sai/khóa tạm thời; cách bootstrap bảo vệ session, phân quyền và CSRF. Mô tả cấu hình cài đặt quản trị nếu đã trực tiếp làm.
+- Phần việc thực tế / giải thích được: `[ghi chức năng đã làm, cách xác thực vai trò và biện pháp bảo vệ]`
+- Tệp đã sửa: `[ghi đường dẫn tương đối]`
+- Minh chứng (commit/PR/demo): `[điền liên kết hoặc mã tham chiếu]`
+- Kiểm chứng: `[ghi TC đã chạy, môi trường, kết quả thực tế và lỗi còn lại]`
+- Nguồn / hỗ trợ AI đã dùng: `[ghi theo SOURCES-AI.md; nếu không dùng, ghi “Không sử dụng”]`
+- Thành viên xác nhận (họ tên, ngày): `[điền]`
+
+### Lò Thị Huệ — UC-06, UC-07, TC-24–TC-29
+
+- Phạm vi phân công: cổng sinh viên và đăng ký học phần.
+- Nội dung kỹ thuật cần trình bày khi xác nhận: cách cổng sinh viên tải hồ sơ/kết quả/lịch theo sinh viên đang đăng nhập; cách đăng ký được kiểm tra trùng và lưu trạng thái chờ duyệt; cách quản trị duyệt/từ chối và sinh viên hủy đăng ký theo trạng thái.
+- Phần việc thực tế / giải thích được: `[ghi chức năng đã làm, luồng đăng ký/duyệt/hủy và quy tắc liên quan]`
+- Tệp đã sửa: `[ghi đường dẫn tương đối]`
+- Minh chứng (commit/PR/demo): `[điền liên kết hoặc mã tham chiếu]`
+- Kiểm chứng: `[ghi TC đã chạy, môi trường, kết quả thực tế và lỗi còn lại]`
+- Nguồn / hỗ trợ AI đã dùng: `[ghi theo SOURCES-AI.md; nếu không dùng, ghi “Không sử dụng”]`
+- Thành viên xác nhận (họ tên, ngày): `[điền]`
+
+### Sụ Li Ta Phim Ma Vông — UC-04, UC-08, TC-16–TC-23
+
+- Phạm vi phân công: quản lý điểm, tính điểm và thống kê.
+- Nội dung kỹ thuật cần trình bày khi xác nhận: kiểm tra điểm thành phần trong khoảng 0–10; công thức tổng kết `0.4 × điểm quá trình + 0.6 × điểm thi`; ngưỡng xếp loại; quy tắc không sửa/xóa điểm đã khóa; cách lọc và tính thống kê.
+- Phần việc thực tế / giải thích được: `[ghi chức năng đã làm, công thức tính/xếp loại và trạng thái khóa điểm]`
+- Tệp đã sửa: `[ghi đường dẫn tương đối]`
+- Minh chứng (commit/PR/demo): `[điền liên kết hoặc mã tham chiếu]`
+- Kiểm chứng: `[ghi TC đã chạy, dữ liệu điểm biên, kết quả thực tế và lỗi còn lại]`
+- Nguồn / hỗ trợ AI đã dùng: `[ghi theo SOURCES-AI.md; nếu không dùng, ghi “Không sử dụng”]`
+- Thành viên xác nhận (họ tên, ngày): `[điền]`
+
+### Bua Văn Văn Lò Khăm — UC-02, UC-03, TC-07–TC-09, TC-12–TC-15
+
+- Phạm vi phân công: quản lý sinh viên/lớp và nhập/xuất CSV.
+- Nội dung kỹ thuật cần trình bày khi xác nhận: quan hệ sinh viên-lớp và cách kiểm tra mã duy nhất; quy trình đọc, xác thực dữ liệu nhập; cách hệ thống xử lý dòng lỗi, trùng mã, lớp không tồn tại và kết quả xuất CSV.
+- Phần việc thực tế / giải thích được: `[ghi chức năng đã làm, kiểm tra dữ liệu và cách xử lý lỗi/rollback khi nhập]`
+- Tệp đã sửa: `[ghi đường dẫn tương đối]`
+- Minh chứng (commit/PR/demo): `[điền liên kết hoặc mã tham chiếu]`
+- Kiểm chứng: `[ghi TC đã chạy, tệp dữ liệu thử, kết quả thực tế và lỗi còn lại]`
+- Nguồn / hỗ trợ AI đã dùng: `[ghi theo SOURCES-AI.md; nếu không dùng, ghi “Không sử dụng”]`
+- Thành viên xác nhận (họ tên, ngày): `[điền]`
+
+### Sổm Mai Đao Thạ Kun — UC-05, TC-10–TC-11, TC-30–TC-32
+
+- Phạm vi phân công: quản lý học phần, thời khóa biểu và thùng rác.
+- Nội dung kỹ thuật cần trình bày khi xác nhận: kiểm tra dữ liệu học phần; cách phát hiện lịch trùng tiết theo phòng/giảng viên và rollback khi xung đột; khác biệt giữa xóa mềm, khôi phục và xóa vĩnh viễn có kiểm tra dữ liệu tham chiếu.
+- Phần việc thực tế / giải thích được: `[ghi chức năng đã làm, quy tắc lịch học và khôi phục/xóa dữ liệu]`
+- Tệp đã sửa: `[ghi đường dẫn tương đối]`
+- Minh chứng (commit/PR/demo): `[điền liên kết hoặc mã tham chiếu]`
+- Kiểm chứng: `[ghi TC đã chạy, dữ liệu/môi trường, kết quả thực tế và lỗi còn lại]`
+- Nguồn / hỗ trợ AI đã dùng: `[ghi theo SOURCES-AI.md; nếu không dùng, ghi “Không sử dụng”]`
+- Thành viên xác nhận (họ tên, ngày): `[điền]`
+
+## Xác nhận của nhóm
+
+- Nhóm trưởng đã đối chiếu phân công, nội dung đóng góp và minh chứng: `Sổm Mai Đao Thạ Kun,Bua Văn Văn Lò Khăm, Sụ Li Ta Phim Ma Vông, Lò Thị Huệ` ngày `10/12/2026`
+- Các ca chưa chạy hoặc không đạt và cách xử lý: `[ghi rõ; không xóa kết quả không đạt]`
+- Thành viên xác nhận rằng phần việc được ghi đúng với đóng góp thực tế: `[liệt kê xác nhận hoặc liên kết biên bản]`
+
+Không ghi thông tin cá nhân thật của sinh viên, mật khẩu, khóa bí mật hoặc cấu hình môi trường vào tài liệu/minh chứng. Dùng dữ liệu giả khi chụp ảnh và trình diễn.
