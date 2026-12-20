@@ -18,7 +18,7 @@
 
 - Phạm vi phân công: cổng sinh viên và đăng ký học phần.
 - Nội dung kỹ thuật cần trình bày khi xác nhận: cách cổng sinh viên tải hồ sơ/kết quả/lịch theo sinh viên đang đăng nhập; cách đăng ký được kiểm tra trùng và lưu trạng thái chờ duyệt; cách quản trị duyệt/từ chối và sinh viên hủy đăng ký theo trạng thái.
-- Phần việc thực tế / giải thích được: `[ghi chức năng đã làm, luồng đăng ký/duyệt/hủy và quy tắc liên quan]`
+- Phần việc thực tế / giải thích được: Đăng ký học phần (kiểm tra đầu vào và lưu Cho_duyet); hủy đăng ký học phần chỉ khi còn chờ duyệt; cổng sinh viên xem kết quả, hồ sơ và đổi mật khẩu theo sinh viên đang đăng nhập; kiểm thử cổng sinh viên trong báo cáo.
 - Tệp đã sửa: `[ghi đường dẫn tương đối]`
 - Minh chứng (commit/PR/demo): `[điền liên kết hoặc mã tham chiếu]`
 - Kiểm chứng: `[ghi TC đã chạy, môi trường, kết quả thực tế và lỗi còn lại]`
