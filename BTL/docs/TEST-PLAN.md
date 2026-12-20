@@ -27,12 +27,12 @@ Mã TC bên dưới khớp với phạm vi trong [PHAN_CONG.md](./PHAN_CONG.md).
 | TC-21 | Khóa điểm đã nhập rồi thử sửa/xóa | Khóa thành công; thao tác sửa/xóa bị từ chối | Chưa chạy |
 | TC-22 | Lọc danh sách điểm theo học phần/lớp/trạng thái | Kết quả và phân trang khớp bộ lọc | Chưa chạy |
 | TC-23 | Xem thống kê khi có điểm và khi chưa có điểm | Giá trị thống kê chính xác; trường hợp không có dữ liệu không gây lỗi | Chưa chạy |
-| TC-24 | Sinh viên xem kết quả học tập theo học kỳ/năm học | Chỉ hiển thị kết quả của tài khoản đó và bộ lọc đã chọn | Chưa chạy |
-| TC-25 | Sinh viên xem thời khóa biểu | Lịch hiển thị đúng theo lớp, học kỳ và năm học | Chưa chạy |
-| TC-26 | Sinh viên đăng ký một/nhiều học phần hợp lệ | Đăng ký được lưu đúng trạng thái và học kỳ/năm học | Chưa chạy |
-| TC-27 | Đăng ký lặp học phần đã đăng ký | Không tạo bản ghi đăng ký trùng | Chưa chạy |
-| TC-28 | Sinh viên hủy đăng ký đang chờ duyệt | Hủy thành công; đăng ký đã duyệt không bị hủy trái quy tắc | Chưa chạy |
-| TC-29 | Quản trị duyệt/từ chối đăng ký và sinh viên đổi mật khẩu bắt buộc | Trạng thái, thông báo và quyền truy cập được cập nhật đúng | Chưa chạy |
+| TC-24 | Sinh viên xem kết quả học tập theo học kỳ/năm học | Chỉ hiển thị kết quả của tài khoản đó và bộ lọc đã chọn | Đạt |
+| TC-25 | Sinh viên xem thời khóa biểu | Lịch hiển thị đúng theo lớp, học kỳ và năm học | Đạt |
+| TC-26 | Sinh viên đăng ký một/nhiều học phần hợp lệ | Đăng ký được lưu đúng trạng thái và học kỳ/năm học | Đạt |
+| TC-27 | Đăng ký lặp học phần đã đăng ký | Không tạo bản ghi đăng ký trùng | Đạt |
+| TC-28 | Sinh viên hủy đăng ký đang chờ duyệt | Hủy thành công; đăng ký đã duyệt không bị hủy trái quy tắc | Đạt |
+| TC-29 | Quản trị duyệt/từ chối đăng ký và sinh viên đổi mật khẩu bắt buộc | Trạng thái, thông báo và quyền truy cập được cập nhật đúng | Đạt |
 | TC-30 | Cấu hình lịch học phần hợp lệ rồi xem thời khóa biểu của sinh viên đã đăng ký được duyệt | Lịch được lưu và chỉ hiển thị trong đúng lớp/học kỳ/năm học; sinh viên chỉ thấy lịch đăng ký đã duyệt | Chưa chạy |
 | TC-31 | Chuyển bản ghi hỗ trợ xóa mềm vào thùng rác rồi khôi phục | Trạng thái xóa được cập nhật đúng; dữ liệu khôi phục xuất hiện lại | Chưa chạy |
 | TC-32 | Xóa vĩnh viễn mục trong thùng rác có và không có dữ liệu tham chiếu | Chỉ xóa khi không còn dữ liệu liên quan; trường hợp còn tham chiếu bị từ chối | Chưa chạy |
