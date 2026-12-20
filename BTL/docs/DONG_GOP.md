@@ -19,9 +19,9 @@
 - Phạm vi phân công: cổng sinh viên và đăng ký học phần.
 - Nội dung kỹ thuật cần trình bày khi xác nhận: cách cổng sinh viên tải hồ sơ/kết quả/lịch theo sinh viên đang đăng nhập; cách đăng ký được kiểm tra trùng và lưu trạng thái chờ duyệt; cách quản trị duyệt/từ chối và sinh viên hủy đăng ký theo trạng thái.
 - Phần việc thực tế / giải thích được: Đăng ký học phần (kiểm tra đầu vào, lưu Cho_duyet); hủy đăng ký học phần chỉ khi còn trạng thái chờ duyệt; cổng sinh viên xem kết quả, hồ sơ và đổi mật khẩu theo sinh viên đang đăng nhập; kiểm thử cổng sinh viên trong báo cáo.
-- Tệp đã sửa: app/controllers/StudentPortalController.php, app/models/StudentPortalModel.php, app/controllers/RegistrationController.php, app/views/student/portal.php, app/views/registration/index.php
+- Tệp đã sửa: `app/controllers/StudentPortalController.php, app/models/StudentPortalModel.php, app/controllers/RegistrationController.php, app/views/student/portal.php, app/views/registration/index.php`
 - Minh chứng (commit/PR/demo): `Minh chứng (commit/PR/demo): https://github.com/leehung702/ICT0025_K64CNTT_Nhom09/blob/main/BTL/app/models/StudentPortalModel.php`
-- Kiểm chứng: Bảng 4.4 báo cáo ghi TC-24–TC-29 “Đạt” (đăng ký, đăng ký trùng, hủy, duyệt/từ chối, xem kết quả, thời khóa biểu); kết quả cụ thể trong TEST-PLAN.md
+- Kiểm chứng: `Bảng 4.4 báo cáo ghi TC-24–TC-29 “Đạt” (đăng ký, đăng ký trùng, hủy, duyệt/từ chối, xem kết quả, thời khóa biểu); kết quả cụ thể trong TEST-PLAN.md`
 - Nguồn / hỗ trợ AI đã dùng: `claude.ai`
 - Thành viên xác nhận (họ tên, ngày): `Lê Tiến Hùng`
 
