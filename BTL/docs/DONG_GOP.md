@@ -29,14 +29,14 @@
 
 - Phạm vi phân công: quản lý điểm, tính điểm và thống kê.
 - Nội dung kỹ thuật cần trình bày khi xác nhận: kiểm tra điểm thành phần trong khoảng 0–10; công thức tổng kết `0.4 × điểm quá trình + 0.6 × điểm thi`; ngưỡng xếp loại; quy tắc không sửa/xóa điểm đã khóa; cách lọc và tính thống kê.
-- Phần việc thực tế / giải thích được: `[ghi chức năng đã làm, công thức tính/xếp loại và trạng thái khóa điểm]`
-- Tệp đã sửa: `[ghi đường dẫn tương đối]`
-- Minh chứng (commit/PR/demo): `[điền liên kết hoặc mã tham chiếu]`
-- Kiểm chứng: `[ghi TC đã chạy, dữ liệu điểm biên, kết quả thực tế và lỗi còn lại]`
-- Nguồn / hỗ trợ AI đã dùng: `[ghi theo SOURCES-AI.md; nếu không dùng, ghi “Không sử dụng”]`
-- Thành viên xác nhận (họ tên, ngày): `[điền]`
+- Phần việc thực tế / giải thích được: `Bài cá nhân quản lý điểm (bảng `diem`): xem danh sách (JOIN `sinhvien`, `hocphan`), thêm, sửa, xóa (POST, có xác nhận), khóa điểm. Mỗi điểm thành phần phải là số trong 0–10, tối đa 2 chữ số thập phân; chỉ nhập một ô thì báo lỗi, để trống cả hai thì lưu `Chua_nhap`. Công thức `diem_tk = 0.4 × diem_qt + 0.6 × diem_thi`, làm tròn 2 chữ số. Xếp loại: A ≥ 8.5; B ≥ 7.0; C ≥ 5.5; D ≥ 4.0; F < 4.0. Trạng thái `Chua_nhap` → `Da_nhap` → `Da_khoa`; điểm `Da_khoa` không sửa được (trang sửa trả 403) và không xóa được (câu xóa có điều kiện `trang_thai <> 'Da_khoa'`). Chức năng lọc và thống kê chưa có trong bài cá nhân.`
+- Tệp đã sửa: `BTCN/helpers.php` (`doc_diem`, `tinh_diem_tk`, `hien_diem`), `BTCN/index.php` (cột Tín chỉ), `BTCN/README.md`
+- Minh chứng (commit/PR/demo): `https://github.com/leehung702/ICT0025_K64CNTT_Nhom09/blob/main/BTL/app/models/StudentPortalModel.php`
+- Kiểm chứng: `17 ca bản đầu do công cụ AI chạy tự động (PHP 8.3, MariaDB 10.11) và 6 ca B1–B6 em chạy trên XAMPP (PHP 8.4.27). Dữ liệu biên: điểm -1 và 11 bị từ chối; 10 và 10 được chấp nhận (TK 10.00, A); 7.123 bị từ chối, 7.25 được chấp nhận; xếp loại tại các mốc 8.5 → A, 8.4 → B, 7.0 → B, 6.9 → C, 5.5 → C, 5.4 → D, 4.0 → D, 3.9 → F (AI chạy tự động). Chưa thử điểm 0 và chưa đối chiếu từng ca với mã TC-16–TC-23 của nhóm. Lỗi còn lại: bài cá nhân chưa có lọc và thống kê; chưa khớp hoàn toàn khung CSDL chung của nhóm (cột `hoc_ky`, `nam_hoc`, `deleted_at`).`
+- Nguồn / hỗ trợ AI đã dùng: `claude.ai`
+- Thành viên xác nhận (họ tên, ngày): `Bua Văn Văn Lo Khăm`
 
-### Bua Văn Văn Lò Khăm — UC-02, UC-03, TC-07–TC-09, TC-12–TC-15
+### Bua Văn Văn Lo Khăm — UC-02, UC-03, TC-07–TC-09, TC-12–TC-15
 
 - Phạm vi phân công: quản lý sinh viên/lớp và nhập/xuất CSV.
 - Nội dung kỹ thuật cần trình bày khi xác nhận: quan hệ sinh viên-lớp và cách kiểm tra mã duy nhất; quy trình đọc, xác thực dữ liệu nhập; cách hệ thống xử lý dòng lỗi, trùng mã, lớp không tồn tại và kết quả xuất CSV.
