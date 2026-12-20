@@ -8,7 +8,7 @@
 - Phạm vi phân công: đăng nhập, phân quyền, bảo mật và cài đặt tài khoản quản trị.
 - Nội dung kỹ thuật cần trình bày khi xác nhận: cách trang đăng nhập phân luồng admin/sinh viên; cách `UserModel` xác minh mật khẩu, ghi nhận lần đăng nhập sai/khóa tạm thời; cách bootstrap bảo vệ session, phân quyền và CSRF. Mô tả cấu hình cài đặt quản trị nếu đã trực tiếp làm.
 - Phần việc thực tế / giải thích được: Làm các chức năng đăng nhập, phân quyền và cài đặt tài khoản quản trị viên
-- Tệp đã sửa: `[ghi đường dẫn tương đối]`
+- Tệp đã sửa: `public/auth/login.php, app/models/UserModel.php, app/bootstrap.php, app/controllers/SettingsController.php, public/admin/settings.php`
 - Minh chứng (commit/PR/demo): `[điền liên kết hoặc mã tham chiếu]`
 - Kiểm chứng: `[ghi TC đã chạy, môi trường, kết quả thực tế và lỗi còn lại]`
 - Nguồn / hỗ trợ AI đã dùng: `[ghi theo SOURCES-AI.md; nếu không dùng, ghi “Không sử dụng”]`
