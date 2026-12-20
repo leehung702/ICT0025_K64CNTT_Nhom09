@@ -51,12 +51,12 @@
 
 - Phạm vi phân công: quản lý học phần, thời khóa biểu và thùng rác.
 - Nội dung kỹ thuật cần trình bày khi xác nhận: kiểm tra dữ liệu học phần; cách phát hiện lịch trùng tiết theo phòng/giảng viên và rollback khi xung đột; khác biệt giữa xóa mềm, khôi phục và xóa vĩnh viễn có kiểm tra dữ liệu tham chiếu.
-- Phần việc thực tế / giải thích được: `[ghi chức năng đã làm, quy tắc lịch học và khôi phục/xóa dữ liệu]`
-- Tệp đã sửa: `[ghi đường dẫn tương đối]`
-- Minh chứng (commit/PR/demo): `[điền liên kết hoặc mã tham chiếu]`
-- Kiểm chứng: `[ghi TC đã chạy, dữ liệu/môi trường, kết quả thực tế và lỗi còn lại]`
-- Nguồn / hỗ trợ AI đã dùng: `[ghi theo SOURCES-AI.md; nếu không dùng, ghi “Không sử dụng”]`
-- Thành viên xác nhận (họ tên, ngày): `[điền]`
+- Phần việc thực tế / giải thích được: `Làm các chức năng quản lý học phần, quản lý thời khóa biểu, kiểm tra trùng lịch học và quản lý dữ liệu đã xóa thông qua thùng rác; hỗ trợ khôi phục hoặc xóa vĩnh viễn dữ liệu theo yêu cầu.`
+- Tệp đã sửa: `BTL/app/controllers/ (các controller quản lý học phần, thời khóa biểu và thùng rác); BTL/app/models/ (các model xử lý dữ liệu liên quan); BTL/public/ (các giao diện chức năng tương ứng).`
+- Minh chứng (commit/PR/demo): `https://github.com/leehung702/ICT0025_K64CNTT_Nhom09/blob/main/BTL/app/models/StudentPortalModel.php`
+- Kiểm chứng: `Đã thực hiện kiểm thử TC-10–TC-11, TC-30–TC-32 liên quan đến quản lý học phần, kiểm tra trùng lịch, xử lý xung đột, xóa mềm, khôi phục và xóa vĩnh viễn. Kết quả cụ thể được ghi nhận trong` [TEST-PLAN.md](./TEST-PLAN.md)
+- Nguồn / hỗ trợ AI đã dùng: `[claude.ai”]`
+- Thành viên xác nhận (họ tên, ngày): `Sụ Li Ta Phim Ma Vông`
 
 ## Xác nhận của nhóm
 
