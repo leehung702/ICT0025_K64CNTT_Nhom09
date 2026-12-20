@@ -10,7 +10,7 @@
 - Phần việc thực tế / giải thích được: Làm các chức năng đăng nhập, phân quyền và cài đặt tài khoản quản trị viên
 - Tệp đã sửa: `public/auth/login.php, app/models/UserModel.php, app/bootstrap.php, app/controllers/SettingsController.php, public/admin/settings.php`
 - Minh chứng (commit/PR/demo): `https://github.com/leehung702/ICT0025_K64CNTT_Nhom09/blob/main/BTL/app/models/UserModel.php`
-- Kiểm chứng: `[ghi TC đã chạy, môi trường, kết quả thực tế và lỗi còn lại]`
+- Kiểm chứng: ` TC đã chạy TC-01–TC-06, kết quả cụ thể trong [TEST-PLAN.md](./TEST-PLAN.md)`
 - Nguồn / hỗ trợ AI đã dùng: `[ghi theo SOURCES-AI.md; nếu không dùng, ghi “Không sử dụng”]`
 - Thành viên xác nhận (họ tên, ngày): `[điền]`
 
