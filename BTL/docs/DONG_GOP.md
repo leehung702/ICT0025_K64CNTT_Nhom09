@@ -40,12 +40,12 @@
 
 - Phạm vi phân công: quản lý sinh viên/lớp và nhập/xuất CSV.
 - Nội dung kỹ thuật cần trình bày khi xác nhận: quan hệ sinh viên-lớp và cách kiểm tra mã duy nhất; quy trình đọc, xác thực dữ liệu nhập; cách hệ thống xử lý dòng lỗi, trùng mã, lớp không tồn tại và kết quả xuất CSV.
-- Phần việc thực tế / giải thích được: `[ghi chức năng đã làm, kiểm tra dữ liệu và cách xử lý lỗi/rollback khi nhập]`
-- Tệp đã sửa: `[ghi đường dẫn tương đối]`
-- Minh chứng (commit/PR/demo): `[điền liên kết hoặc mã tham chiếu]`
-- Kiểm chứng: `[ghi TC đã chạy, tệp dữ liệu thử, kết quả thực tế và lỗi còn lại]`
-- Nguồn / hỗ trợ AI đã dùng: `[ghi theo SOURCES-AI.md; nếu không dùng, ghi “Không sử dụng”]`
-- Thành viên xác nhận (họ tên, ngày): `[điền]`
+- Phần việc thực tế / giải thích được: `Thực hiện chức năng thêm, sửa, xóa sinh viên và lớp; nhập danh sách sinh viên từ CSV và xuất CSV/Excel`
+- Tệp đã sửa: `CrudController.php, ClassController.php, `
+- Minh chứng (commit/PR/demo): `https://github.com/leehung702/ICT0025_K64CNTT_Nhom09/tree/main/BTL`
+- Kiểm chứng: `https://github.com/leehung702/ICT0025_K64CNTT_Nhom09/tree/main/BTL`
+- Nguồn / hỗ trợ AI đã dùng: `ChatGPT hỗ trợ giải thích và rà soát mã nguồn.`
+- Thành viên xác nhận (họ tên, ngày): ` Sổm Mai Đao Thạ Kun`
 
 ### Sổm Mai Đao Thạ Kun — UC-05, TC-10–TC-11, TC-30–TC-32
 
