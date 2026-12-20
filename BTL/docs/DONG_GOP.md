@@ -9,7 +9,7 @@
 - Nội dung kỹ thuật cần trình bày khi xác nhận: cách trang đăng nhập phân luồng admin/sinh viên; cách `UserModel` xác minh mật khẩu, ghi nhận lần đăng nhập sai/khóa tạm thời; cách bootstrap bảo vệ session, phân quyền và CSRF. Mô tả cấu hình cài đặt quản trị nếu đã trực tiếp làm.
 - Phần việc thực tế / giải thích được: Làm các chức năng đăng nhập, phân quyền và cài đặt tài khoản quản trị viên
 - Tệp đã sửa: `public/auth/login.php, app/models/UserModel.php, app/bootstrap.php, app/controllers/SettingsController.php, public/admin/settings.php`
-- Minh chứng (commit/PR/demo): `(https://github.com/leehung702/ICT0025_K64CNTT_Nhom09/blob/main/BTL/app/models/UserModel.php)`
+- Minh chứng (commit/PR/demo): `https://github.com/leehung702/ICT0025_K64CNTT_Nhom09/blob/main/BTL/app/models/UserModel.php`
 - Kiểm chứng: `[ghi TC đã chạy, môi trường, kết quả thực tế và lỗi còn lại]`
 - Nguồn / hỗ trợ AI đã dùng: `[ghi theo SOURCES-AI.md; nếu không dùng, ghi “Không sử dụng”]`
 - Thành viên xác nhận (họ tên, ngày): `[điền]`
